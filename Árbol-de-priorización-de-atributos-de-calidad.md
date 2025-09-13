@@ -1,4 +1,6 @@
 
+# Diagrama de Atributos de Calidad del Sistema
+
 ```mermaid
 graph TD
     A[Calidad del Sistema]
@@ -23,3 +25,4 @@ graph TD
     A --> F[Interoperabilidad]
     F --> F1[EC10: Integración con sistemas externos de la alcaldía (Alto, Bajo)]
     F --> F2[EC11: APIs estándar para futuros servicios (Alto, Bajo)]
+
