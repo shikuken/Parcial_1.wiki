@@ -1,23 +1,41 @@
 **Escalabilidad (rendimiento):**
 
-Estímulo: 5,000 usuarios intentan radicar solicitudes en el primer día de pago de impuestos.
+Fuente: 5,000 ciudadanos
 
-Entorno: Hora pico, infraestructura en la nube.
+Estímulo: Intentan radicar solicitudes simultáneamente el primer día de pago de impuestos
 
-Respuesta esperada: El sistema procesa las solicitudes sin caídas, con tiempos de respuesta < 2 segundos.
+Artefacto: Sistema de atención ciudadana
+
+Respuesta: El sistema procesa las solicitudes sin caídas
+
+Medida de la Respuesta: Tiempo de respuesta menor a 2 segundos
+
+Ambiente: En horario pico de operación
 
 **Seguridad:**
 
-Estímulo: Un usuario intenta acceder con credenciales incorrectas 5 veces seguidas.
+Fuente: Usuario no autorizado
 
-Entorno: Sesión de login.
+Estímulo: Intenta acceder al sistema con credenciales incorrectas más de 5 veces
 
-Respuesta esperada: La cuenta se bloquea temporalmente, se genera un log y se notifica al administrador.
+Artefacto: Módulo de autenticación
+
+Respuesta: La cuenta se bloquea temporalmente y se registra el intento fallido
+
+Medida de la Respuesta: Bloqueo inmediato tras el quinto intento
+
+Ambiente: En operación normal
 
 **Disponibilidad:**
 
-Estímulo: Se cae un nodo del servidor de aplicaciones en producción.
+Fuente: Nodo de servidor de aplicaciones
 
-Entorno: Operación normal durante horario laboral.
+Estímulo: Falla inesperada en uno de los nodos de producción
 
-Respuesta esperada: El balanceador redirige tráfico a otros nodos, manteniendo la continuidad del servicio.
+Artefacto: Infraestructura de la nube / balanceador de carga
+
+Respuesta: El balanceador redirige automáticamente el tráfico a otros nodos disponibles
+
+Medida de la Respuesta: Recuperación en menos de 30 segundos, sin afectar al usuario final
+
+Ambiente: En horario laboral
